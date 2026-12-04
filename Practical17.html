@@ -1,0 +1,86 @@
+Aim: To develop a website by applying CSS transforms, transitions, and keyframe animations to images, buttons, cards, and other interface elements.
+
+Program: 
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Animation Example</title>
+
+    <style>
+        body {
+            background-color: lightblue;
+            font-family: Arial;
+            text-align: center;
+        }
+
+        h1 {
+            color: darkblue;
+        }
+
+        .card {
+            background-color: white;
+            width: 250px;
+            padding: 30px;
+            margin: 50px auto;
+            border: 2px solid black;
+            transition: transform 0.5s;
+        }
+
+        .card:hover {
+            transform: scale(1.1) rotate(5deg);
+        }
+
+        button {
+            background-color: blue;
+            color: white;
+            padding: 12px 20px;
+            border: none;
+            transition: 0.5s;
+        }
+
+        button:hover {
+            background-color: red;
+            transform: scale(1.2);
+        }
+
+        @keyframes move {
+            from {
+                transform: translateX(0);
+            }
+
+            to {
+                transform: translateX(100px);
+            }
+        }
+
+        .box {
+            background-color: orange;
+            width: 100px;
+            height: 100px;
+            margin: 30px auto;
+            animation: move 2s infinite alternate;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>CSS Animation Effects</h1>
+
+    <div class="card">
+        <h2>Welcome</h2>
+        <p>This is a CSS card.</p>
+        <button>Click Me</button>
+    </div>
+
+    <h2>Keyframe Animation</h2>
+
+    <div class="box"></div>
+
+</body>
+</html>
+
+
+
+
+Output Screenshot:
