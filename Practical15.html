@@ -1,0 +1,81 @@
+Aim: To create a responsive webpage using viewport units, relative units, breakpoints and CSS media queries.
+
+Program: 
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Responsive Webpage</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: lightblue;
+            margin: 0;
+        }
+
+        h1 {
+            text-align: center;
+            color: darkblue;
+        }
+
+        .container {
+            display: flex;
+            justify-content: space-around;
+            padding: 2vw;
+        }
+
+        .box {
+            background-color: white;
+            width: 30%;
+            padding: 2%;
+            text-align: center;
+            border: 2px solid blue;
+        }
+
+        @media (max-width: 600px) {
+            body {
+                background-color: lightyellow;
+            }
+
+            .container {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .box {
+                width: 80%;
+                margin: 10px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Responsive Webpage</h1>
+
+    <div class="container">
+
+        <div class="box">
+            <h2>Home</h2>
+            <p>Welcome to Home Page</p>
+        </div>
+
+        <div class="box">
+            <h2>About</h2>
+            <p>About Our Website</p>
+        </div>
+
+        <div class="box">
+            <h2>Contact</h2>
+            <p>Contact Us</p>
+        </div>
+
+    </div>
+
+</body>
+</html>
+
+
+
+Output Screenshot:
