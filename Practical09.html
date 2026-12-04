@@ -1,0 +1,90 @@
+Aim: Create a college/student portal webpage with a well-organized navigation menu, clearly structured content sections, buttons, forms, and feedback messages.
+
+Program: 
+<!DOCTYPE html>
+<html>
+<head>
+    <title>College Student Portal</title>
+</head>
+<body>
+
+    <header>
+        <h1>College Student Portal</h1>
+        <p>Welcome to Student Dashboard</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a> |
+        <a href="#courses">Courses</a> |
+        <a href="#registration">Registration</a> |
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <main>
+
+        <section id="home">
+            <h2>Home</h2>
+            <p>Welcome to our college student portal.</p>
+        </section>
+
+        <section id="courses">
+            <h2>Available Courses</h2>
+            <ul>
+                <li>B.Tech CSE</li>
+                <li>BCA</li>
+                <li>MCA</li>
+            </ul>
+        </section>
+
+        <section id="registration">
+            <h2>Student Registration</h2>
+
+            <form onsubmit="showMessage(event)">
+                <label>Name:</label>
+                <input type="text" required>
+                <br><br>
+
+                <label>Email:</label>
+                <input type="email" required>
+                <br><br>
+
+                <label>Course:</label>
+                <select>
+                    <option>B.Tech CSE</option>
+                    <option>BCA</option>
+                    <option>MCA</option>
+                </select>
+                <br><br>
+
+                <button type="submit">Register</button>
+                <button type="reset">Reset</button>
+            </form>
+
+            <p id="message"></p>
+        </section>
+
+        <section id="contact">
+            <h2>Contact Us</h2>
+            <p>Email: info@college.com</p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Copyright 2026</p>
+    </footer>
+
+    <script>
+        function showMessage(event) {
+            event.preventDefault();
+            document.getElementById("message").innerHTML =
+            "Registration Successful!";
+        }
+    </script>
+
+</body>
+</html>
+
+
+
+Output Screenshot:
