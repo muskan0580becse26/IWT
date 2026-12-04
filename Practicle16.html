@@ -1,0 +1,73 @@
+Aim: To develop a webpage using CSS pseudo-classes and pseudo-elements. Use ::before and ::after to insert decorative content without modifying HTML.
+
+Program: 
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Pseudo Classes and Elements</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: lightblue;
+            text-align: center;
+        }
+
+        h1 {
+            color: darkblue;
+        }
+
+        button {
+            background-color: blue;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: green;
+        }
+
+        p::first-letter {
+            color: red;
+            font-size: 30px;
+        }
+
+        h2::before {
+            content: "★ ";
+            color: orange;
+        }
+
+        h2::after {
+            content: " ★";
+            color: orange;
+        }
+
+        a:hover {
+            color: red;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>CSS Pseudo Classes and Elements</h1>
+
+    <h2>Welcome to CSS</h2>
+
+    <p>CSS makes webpages attractive and beautiful.</p>
+
+    <button>Click Me</button>
+
+    <br><br>
+
+    <a href="https://www.google.com">Visit Google</a>
+
+</body>
+</html>
+
+
+
+
+Output Screenshot:
